@@ -1,0 +1,55 @@
+{
+  "id": "./",
+  "name": "搞钱方略 · SideLedger",
+  "short_name": "搞钱方略",
+  "description": "程序员与独立开发者的交互式副业决策、ROI 算账与 SOP 实战工作台（融合 442 篇方案、70 篇树洞、45 个真实案例与 310 个工具）",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#f6f4ee",
+  "theme_color": "#131917",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "ROI 财务沙盘",
+      "short_name": "ROI 沙盘",
+      "url": "./#/roi",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "我的实战看板",
+      "short_name": "实战看板",
+      "url": "./#/workspace",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "创业烦恼树洞",
+      "short_name": "烦恼树洞",
+      "url": "./#/treehole",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
